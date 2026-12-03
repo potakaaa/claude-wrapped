@@ -6,7 +6,7 @@
   const grain = document.querySelector('[data-grain]');
   if (grain) { const n = 256, c = document.createElement('canvas'); c.width = c.height = n;
     const x = c.getContext('2d'), im = x.createImageData(n, n), d = im.data;
-    for (let i = 0; i < d.length; i += 4) { const w = Math.random() < .45; d[i] = d[i + 1] = d[i + 2] = w ? 255 : 0; d[i + 3] = Math.pow(Math.random(), 1.4) * (w ? 25 : 44); }
+    for (let i = 0; i < d.length; i += 4) { const w = Math.random() < .45; d[i] = d[i + 1] = d[i + 2] = w ? 255 : 0; d[i + 3] = Math.pow(Math.random(), 1.4) * (w ? 8 : 15); } // barely-there texture, well below the cards
     x.putImageData(im, 0, 0); grain.style.backgroundImage = `url(${c.toDataURL()})`; }
   const VS = `#version 300 es
 layout(location=0) in vec2 p; void main(){ gl_Position = vec4(p, 0., 1.); }`;
