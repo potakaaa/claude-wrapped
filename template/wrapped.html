@@ -29,6 +29,9 @@ body{font-family:Unbounded,system-ui,sans-serif;color:var(--cream);-webkit-font-
 #bars b{display:block;height:100%;background:var(--cream);transform:scaleX(0);transform-origin:left;transition:background .5s}
 .frame{position:absolute;z-index:4;top:78px;left:84px;right:84px;display:flex;justify-content:space-between;align-items:center;font:400 24px/1 Unbounded,sans-serif;letter-spacing:0;color:var(--cream);transition:color .5s}
 .frame span{display:flex;align-items:center;gap:14px}
+.credit{position:absolute;z-index:4;right:84px;bottom:96px;display:flex;align-items:center;gap:18px;font:300 20px/1 Unbounded,sans-serif;letter-spacing:.01em;color:rgba(240,238,230,.7)}
+.credit i{width:64px;border-top:1px solid rgba(240,238,230,.5)}
+.credit b{font-weight:400;color:var(--cream)}
 .lt .frame{color:var(--ink)}.lt #bars i{background:rgba(20,20,19,.24)}.lt #bars b{background:var(--ink)}
 .nav{position:absolute;z-index:6;top:0;bottom:0;background:none;border:0;cursor:pointer;-webkit-user-select:none;user-select:none}
 .nav.prev{left:0;width:30%}.nav.next{right:0;width:70%}
@@ -95,6 +98,7 @@ body{font-family:Unbounded,system-ui,sans-serif;color:var(--cream);-webkit-font-
   <div class="grain" aria-hidden="true"></div>
   <div id="bars" aria-hidden="true"></div>
   <div class="frame" aria-hidden="true"><span id="mark"></span><span id="folio"></span></div>
+  <p class="credit" id="credit"><i></i><span>made by <b>potakaaa</b></span></p>
   <button class="nav prev" type="button" aria-label="Previous card"></button>
   <button class="nav next" type="button" aria-label="Next card"></button>
 </main>
@@ -480,7 +484,7 @@ function renderCard() {
   cv.width = 1080; cv.height = 1920; sA = sB = cur; paint(performance.now(), 1); x.drawImage(cv, 0, 0); // same task as the draw, so the buffer is still valid
   cv.width = w0; cv.height = Math.round(w0 * 16 / 9); dirty = true;
   const font = cs => `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`, rg = document.createRange();
-  for (const root of [document.getElementById('mark'), card]) {
+  for (const root of [document.getElementById('mark'), document.getElementById('credit'), card]) {
     for (const e of root.querySelectorAll('*')) { if (e.closest('svg')) continue;      // hairlines
       const cs = getComputedStyle(e), r = e.getBoundingClientRect();
       for (const [side, y] of [['Top', Yy(r)], ['Bottom', (r.bottom - o.top) / s - 1]]) { const bw = parseFloat(cs['border' + side + 'Width']);

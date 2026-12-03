@@ -1,30 +1,64 @@
 # Claude Wrapped
 
-Your year in Claude Code, as 7 story cards you can post. Liquid gradients, film grain, and every number pulled from your own local session logs.
+**Your year in Claude Code, as story cards you can post.** Liquid gradients, film grain, and real numbers from your own usage: prompts, tokens, lines of code, top projects, favourite model, your peak hour and your coding "aura".
 
-Nothing leaves your machine. A Node script reads `~/.claude*/projects/**/*.jsonl` and writes one HTML file.
+Everything runs on your computer. It reads your local Claude Code history and makes one web page. Nothing is uploaded anywhere.
 
-## Install
+---
 
-**As a Claude Code plugin**
+## Get yours in 30 seconds
+
+You need [Node.js](https://nodejs.org) 18 or newer. If you use Claude Code, you already have it.
+
+### Option 1: just ask your AI (easiest)
+
+Open **Claude Code, Codex, Gemini CLI, Antigravity, Cursor** or any coding agent and paste:
+
+```
+Run my Claude Wrapped: npx -y github:potakaaa/claude-wrapped
+```
+
+Your wrapped opens in the browser.
+
+### Option 2: one command in your terminal
+
+```bash
+npx -y github:potakaaa/claude-wrapped
+```
+
+### Option 3: install as a Claude Code plugin
+
+Inside Claude Code, run these two lines:
+
 ```
 /plugin marketplace add potakaaa/claude-wrapped
 /plugin install claude-wrapped@claude-wrapped
 ```
-Then tell Claude: **"claude wrapped"**.
 
-**Or just ask Claude.** Paste this repo URL into Claude Code and say "run this". Or run it yourself (Node 18+):
-```
-git clone https://github.com/potakaaa/claude-wrapped && node claude-wrapped/scripts/wrapped.mjs
-```
+From then on, just say **"claude wrapped"** to Claude.
 
-It opens `~/claude-wrapped-<year>.html`. Tap through the cards and hit **Share** to save one as a 1080×1920 story PNG.
+---
 
-Options: `--year 2025`, `--no-open`.
+## Using it
 
-## What it counts
-Prompts, sessions, tokens, lines written, top projects, models, tools and languages, peak hour, streaks, how often you said please, and your "aura".
+- **Tap** the right side (or press →) for the next card, and the left side to go back. Hold to pause.
+- **Share** saves the card you're on as a 1080×1920 image, ready for Instagram, WhatsApp or TikTok stories. On a phone it opens the share sheet.
+- The file is saved as `claude-wrapped-2026.html` in your home folder. Open it any time.
 
-Heads-up: project names are your folder names. Check them before you post.
+**Another year:** `npx -y github:potakaaa/claude-wrapped --year 2025`
 
-MIT
+## Before you post
+
+Your top projects are shown by **folder name**. If one is a client or a secret project, check the card first.
+
+## Questions
+
+**It says "No Claude Code activity found".** There's no Claude Code history on this computer for that year. Claude Code keeps its logs in `~/.claude/projects`. If you deleted them or use Claude Code on another machine, run it there.
+
+**Does it work with Codex / Gemini usage?** Not yet. It wraps your Claude Code usage, but you can run it from any agent.
+
+**Is my data sent anywhere?** No. Read [`scripts/stats.mjs`](scripts/stats.mjs): it only reads local files and has no network code. The only things fetched online are the web fonts.
+
+---
+
+Made by [potakaaa](https://github.com/potakaaa) · MIT

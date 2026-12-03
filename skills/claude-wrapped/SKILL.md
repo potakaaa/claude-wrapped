@@ -3,7 +3,7 @@ name: claude-wrapped
 description: Build the user's Claude Wrapped, a year-in-review story deck of their Claude Code usage. Use when the user says "claude wrapped", "my wrapped", "year in review" or similar.
 ---
 
-Run this and nothing else:
+Run this and nothing else (the plugin ships the script):
 
 ```bash
 node "${CLAUDE_PLUGIN_ROOT}/scripts/wrapped.mjs"
