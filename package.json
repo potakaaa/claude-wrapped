@@ -1,5 +1,5 @@
 {
-  "name": "claude-wrapped",
+  "name": "@potakaaa/claude-wrapped",
   "version": "0.1.0",
   "description": "Your year in Claude Code, wrapped: story cards built from your local session logs.",
   "type": "module",
@@ -27,5 +27,8 @@
     "spotify-wrapped",
     "usage-stats",
     "cli"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }
