@@ -1,8 +1,17 @@
-# Claude Wrapped
+# Claude Wrapped: Spotify Wrapped for Claude Code
 
-**Your year in Claude Code, as story cards you can post.** Liquid gradients, film grain, and real numbers from your own usage: prompts, tokens, lines of code, top projects, favourite model, your peak hour and your coding "aura".
+**Your Claude Code year in review, as story cards you can post.** Liquid gradients, film grain, and real numbers from your own usage: prompts, tokens, lines of code, top projects, favourite model, your peak hour and your coding "aura".
 
 Everything runs on your computer. It reads your local Claude Code history and makes one web page. Nothing is uploaded anywhere.
+
+**[Live demo](https://claudewrapped.rald.site/demo)** · **[Website](https://claudewrapped.rald.site)**
+
+<p align="center">
+  <img src="site/cards/7.jpg" width="200" alt="Claude Wrapped summary card">
+  <img src="site/cards/2.jpg" width="200" alt="Claude Code prompts card">
+  <img src="site/cards/3.jpg" width="200" alt="Claude Code tokens card">
+  <img src="site/cards/6.jpg" width="200" alt="Coding aura card: The Conductor">
+</p>
 
 ---
 
@@ -61,4 +70,4 @@ Your top projects are shown by **folder name**. If one is a client or a secret p
 
 ---
 
-Made by [potakaaa](https://github.com/potakaaa) · MIT
+Made by [potakaaa](https://github.com/potakaaa) · MIT · Not affiliated with Anthropic

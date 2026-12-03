@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Claude Wrapped · Your year in Claude Code, wrapped</title>
-<meta name="description" content="Claude Wrapped is a Spotify Wrapped for Claude Code: your prompts, tokens, peak hour, top projects and coding aura as story cards you can post. One command, runs locally, nothing uploaded.">
+<title>Claude Wrapped 2026 · Your Claude Code year in review</title>
+<meta name="description" content="Spotify Wrapped for Claude Code. Your 2026 prompts, tokens, peak hour, top projects and coding aura as story cards. One command, runs locally, nothing uploaded.">
 <meta name="author" content="Rald (potakaaa)">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0e0d12">
@@ -13,31 +13,36 @@
 <meta property="og:site_name" content="Claude Wrapped">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://claudewrapped.rald.site/">
-<meta property="og:title" content="Claude Wrapped · Your year in Claude Code, wrapped">
+<meta property="og:title" content="Claude Wrapped 2026 · Your Claude Code year in review">
 <meta property="og:description" content="Your year in Claude Code as story cards you can post. Prompts, tokens, peak hour and your coding aura. One command, nothing uploaded.">
-<meta property="og:image" content="https://claudewrapped.rald.site/og.png">
+<meta property="og:image" content="https://claudewrapped.rald.site/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Claude Wrapped story cards on a warm liquid gradient">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Claude Wrapped · Your year in Claude Code, wrapped">
+<meta name="twitter:title" content="Claude Wrapped 2026 · Your Claude Code year in review">
 <meta name="twitter:description" content="Your year in Claude Code as story cards you can post. One command, nothing uploaded.">
-<meta name="twitter:image" content="https://claudewrapped.rald.site/og.png">
+<meta name="twitter:image" content="https://claudewrapped.rald.site/og.jpg">
 <meta name="twitter:image:alt" content="Claude Wrapped story cards on a warm liquid gradient">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebSite","@id":"https://claudewrapped.rald.site/#site","name":"Claude Wrapped","url":"https://claudewrapped.rald.site/"},
-{"@type":"SoftwareApplication","name":"Claude Wrapped","url":"https://claudewrapped.rald.site/","description":"A Spotify-Wrapped-style year in review for Claude Code, made from your local session logs and exported as 9:16 story cards.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows (Node.js 18+)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://claudewrapped.rald.site/og.png","downloadUrl":"https://github.com/potakaaa/claude-wrapped","license":"https://opensource.org/licenses/MIT","author":{"@type":"Person","name":"Rald","alternateName":"potakaaa","url":"https://github.com/potakaaa"}},
-{"@type":"HowTo","name":"How to get your Claude Wrapped","totalTime":"PT1M","step":[
-{"@type":"HowToStep","name":"Ask your AI","text":"Paste into Claude Code, Codex, Gemini CLI or Cursor: Run my Claude Wrapped: npx -y github:potakaaa/claude-wrapped"},
-{"@type":"HowToStep","name":"Or run one command","text":"With Node.js 18 or newer, run npx -y github:potakaaa/claude-wrapped in your terminal."},
-{"@type":"HowToStep","name":"Or install the plugin","text":"In Claude Code run /plugin marketplace add potakaaa/claude-wrapped then /plugin install wrapped@potakaaa."}]}
+{"@type":"WebSite","@id":"https://claudewrapped.rald.site/#site","name":"Claude Wrapped","alternateName":["Claude Code Wrapped","claude-wrapped"],"url":"https://claudewrapped.rald.site/","inLanguage":"en","publisher":{"@id":"https://claudewrapped.rald.site/#rald"}},
+{"@type":"Person","@id":"https://claudewrapped.rald.site/#rald","name":"Rald","alternateName":"potakaaa","url":"https://rald.site/","sameAs":["https://github.com/potakaaa"]},
+{"@type":"SoftwareApplication","@id":"https://claudewrapped.rald.site/#app","name":"Claude Wrapped","url":"https://claudewrapped.rald.site/","description":"A Spotify-Wrapped-style year in review for Claude Code, made from your local session logs and exported as 9:16 story cards.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows (Node.js 18+)","softwareVersion":"0.1.0","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://claudewrapped.rald.site/og.jpg","screenshot":["https://claudewrapped.rald.site/cards/7.jpg","https://claudewrapped.rald.site/cards/2.jpg","https://claudewrapped.rald.site/cards/6.jpg"],"downloadUrl":"https://github.com/potakaaa/claude-wrapped","sameAs":"https://github.com/potakaaa/claude-wrapped","license":"https://opensource.org/licenses/MIT","author":{"@id":"https://claudewrapped.rald.site/#rald"}},
+{"@type":"FAQPage","@id":"https://claudewrapped.rald.site/#faq","mainEntity":[
+{"@type":"Question","name":"What is Claude Wrapped?","acceptedAnswer":{"@type":"Answer","text":"A Spotify Wrapped style year in review for Claude Code. It reads your local session logs and turns your prompts, tokens, peak hour, top projects, lead model and coding aura into seven 9:16 story cards."}},
+{"@type":"Question","name":"Is it official?","acceptedAnswer":{"@type":"Answer","text":"No. Claude Wrapped is an independent open source project by Rald. It is not affiliated with Anthropic or Spotify."}},
+{"@type":"Question","name":"Is my data uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. It runs on your computer, reads the Claude Code logs in ~/.claude/projects and writes one HTML file to your home folder. The stats script has no network code."}},
+{"@type":"Question","name":"Can I wrap another year?","acceptedAnswer":{"@type":"Answer","text":"Yes. Add a year: npx -y github:potakaaa/claude-wrapped --year 2025"}},
+{"@type":"Question","name":"Why does it say no Claude Code activity found?","acceptedAnswer":{"@type":"Answer","text":"There is no Claude Code history on this computer for that year. Run it on the machine where you use Claude Code."}},
+{"@type":"Question","name":"Does it work with Codex, Gemini CLI or Cursor?","acceptedAnswer":{"@type":"Answer","text":"You can run it from any coding agent, but it only wraps your Claude Code usage."}}]}
 ]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="manifest" href="/site.webmanifest">
 <style>
+@font-face{font-family:Unbounded;font-style:normal;font-weight:200 900;font-display:swap;src:url(/assets/unbounded-latin.woff2) format('woff2')}
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#0e0d12;--cream:#F0EEE6;--muted:rgba(240,238,230,.72);--line:rgba(240,238,230,.26);--apricot:#F2A45C;
   --gut:clamp(20px,5.8vw,84px);--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
@@ -81,7 +86,7 @@ main,footer,header{position:relative;z-index:1}
 
 /* cards */
 .show{padding-top:clamp(72px,9vw,140px);padding-bottom:clamp(36px,5vw,80px);overflow:hidden}
-.show h2,.get h2,.auras-s h2{font-size:clamp(34px,5.6vw,84px);margin-top:20px}
+.show h2,.get h2,.auras-s h2,.faq h2{font-size:clamp(34px,5.6vw,84px);margin-top:20px}
 .show .sub,.auras-s .sub{color:var(--muted);font-size:clamp(14px,1.25vw,17px);max-width:30em;margin-top:22px}
 .fan{list-style:none;display:flex;gap:14px;margin:clamp(40px,5vw,70px) calc(var(--gut)*-1) 0;padding:10px var(--gut) 30px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .fan::-webkit-scrollbar{display:none}
@@ -136,6 +141,15 @@ footer::before{content:'';position:absolute;inset:0 0 auto;height:160px;backgrou
 .repo svg{flex:none;transition:transform .25s}.repo:hover svg{transform:translateX(5px)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 32px;margin-top:clamp(36px,5vw,72px);padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;font-weight:400;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+.faq{padding-top:clamp(48px,6vw,90px);padding-bottom:clamp(56px,8vw,130px)}
+.qa{margin-top:clamp(30px,4vw,56px);border-bottom:1px solid var(--line)}
+.qa details{border-top:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:64px;padding:14px 0;font-size:clamp(16px,1.6vw,22px);letter-spacing:-.03em}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:'+';color:var(--apricot)}
+.qa details[open] summary::after{content:'–'}
+.qa p{color:var(--muted);font-size:clamp(13.5px,1.1vw,15.5px);max-width:44em;padding-bottom:22px}
+.qa code{font-family:var(--mono);font-size:.92em;word-break:break-all}
 </style>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
@@ -152,7 +166,7 @@ footer::before{content:'';position:absolute;inset:0 0 auto;height:160px;backgrou
   <section class="hero wrap" data-window>
     <p class="cap"><span>Your year in Claude Code</span><svg width="150" height="14" viewBox="0 0 150 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 7h149M143 1l6 6-6 6"/></svg></p>
     <h1 class="t">Claude<br>Wrapped</h1>
-    <p class="pitch">Your year in Claude Code, as story cards you can post. Real numbers from your own usage, on liquid gradients.</p>
+    <p class="pitch">Your Claude Code year in review, as story cards you can post. Real numbers from your own usage, on liquid gradients.</p>
     <div class="cta">
       <div class="cmd"><code>npx -y github:potakaaa/claude-wrapped</code><button type="button" data-copy aria-label="Copy the command">Copy</button></div>
       <a class="link" href="https://github.com/potakaaa/claude-wrapped"><span>View on GitHub</span><svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 6h25M20 1l5 5-5 5"/></svg></a>
@@ -162,17 +176,17 @@ footer::before{content:'';position:absolute;inset:0 0 auto;height:160px;backgrou
   <section class="show solid wrap" aria-labelledby="h-cards">
     <p class="cap"><span>01</span><svg width="110" height="14" viewBox="0 0 110 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 7h109M103 1l6 6-6 6"/></svg><span>The cards</span></p>
     <h2 class="t" id="h-cards">Seven cards.<br>One very busy year.</h2>
-    <p class="sub">Prompts, tokens, your peak hour, top projects and your lead model. Sample data here; yours will be more incriminating.</p>
+    <p class="sub">Your Claude Code stats: prompts, tokens, peak hour, top projects and lead model. Sample data here; yours will be more incriminating.</p>
     <ol class="fan">
-      <li style="--i:-3"><a href="demo.html#1"><img src="cards/1.jpg" width="540" height="960" alt="Intro card: Your year, wrapped."></a></li>
-      <li style="--i:-2"><a href="demo.html#2"><img src="cards/2.jpg" width="540" height="960" loading="lazy" alt="Prompts card: 15,368 prompts sent."></a></li>
-      <li style="--i:-1"><a href="demo.html#3"><img src="cards/3.jpg" width="540" height="960" loading="lazy" alt="Tokens card: 48.6 billion tokens."></a></li>
-      <li style="--i:0"><a href="demo.html#7"><img src="cards/7.jpg" width="540" height="960" loading="lazy" alt="Summary card: the whole year on one poster."></a></li>
-      <li style="--i:1"><a href="demo.html#4"><img src="cards/4.jpg" width="540" height="960" loading="lazy" alt="Peak hour card: 10 PM, drawn as an eclipse."></a></li>
-      <li style="--i:2"><a href="demo.html#5"><img src="cards/5.jpg" width="540" height="960" loading="lazy" alt="Top projects and lead model card."></a></li>
-      <li style="--i:3"><a href="demo.html#6"><img src="cards/6.jpg" width="540" height="960" loading="lazy" alt="Aura card: The Conductor."></a></li>
+      <li style="--i:-3"><a href="/demo#1"><img src="cards/1.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Claude Wrapped intro card: Your year, wrapped."></a></li>
+      <li style="--i:-2"><a href="/demo#2"><img src="cards/2.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Claude Code prompts card: 15,368 prompts sent this year."></a></li>
+      <li style="--i:-1"><a href="/demo#3"><img src="cards/3.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Claude Code token usage card: 48.6 billion tokens."></a></li>
+      <li style="--i:0"><a href="/demo#7"><img src="cards/7.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Claude Wrapped summary card: the whole year on one poster."></a></li>
+      <li style="--i:1"><a href="/demo#4"><img src="cards/4.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Peak coding hour card: 10 PM, drawn as an eclipse."></a></li>
+      <li style="--i:2"><a href="/demo#5"><img src="cards/5.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Top Claude Code projects and lead model card."></a></li>
+      <li style="--i:3"><a href="/demo#6"><img src="cards/6.jpg" width="540" height="960" loading="lazy" decoding="async" alt="Coding aura card: The Conductor."></a></li>
     </ol>
-    <p class="after"><a class="link" href="demo.html"><span>Play the live demo</span><svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 6h25M20 1l5 5-5 5"/></svg></a></p>
+    <p class="after"><a class="link" href="/demo"><span>Play the live demo</span><svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 6h25M20 1l5 5-5 5"/></svg></a></p>
   </section>
 
   <section class="auras-s solid wrap" aria-labelledby="h-aura">
@@ -206,12 +220,24 @@ footer::before{content:'';position:absolute;inset:0 0 auto;height:160px;backgrou
     <div class="end"><p class="private"><b>Private by design.</b> It runs on your computer, reads your local Claude Code history and makes one web page. Nothing is uploaded anywhere.</p>
       <a class="link" href="https://github.com/potakaaa/claude-wrapped"><span>Read the source on GitHub</span><svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 6h25M20 1l5 5-5 5"/></svg></a></div>
   </section>
+  <section class="faq solid wrap" aria-labelledby="h-faq">
+    <p class="cap"><span>04</span><svg width="110" height="14" viewBox="0 0 110 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 7h109M103 1l6 6-6 6"/></svg><span>Questions</span></p>
+    <h2 class="t" id="h-faq">Fair<br>questions.</h2>
+    <div class="qa">
+      <details><summary>What is Claude Wrapped?</summary><p>A Spotify Wrapped style year in review for Claude Code. It reads your local session logs and turns your prompts, tokens, peak hour, top projects, lead model and coding aura into seven 9:16 story cards.</p></details>
+      <details><summary>Is it official?</summary><p>No. Claude Wrapped is an independent open source project by Rald. It is not affiliated with Anthropic or Spotify.</p></details>
+      <details><summary>Is my data uploaded anywhere?</summary><p>No. It runs on your computer, reads the Claude Code logs in ~/.claude/projects and writes one HTML file to your home folder. The stats script has no network code.</p></details>
+      <details><summary>Can I wrap another year?</summary><p>Yes. Add a year: <code>npx -y github:potakaaa/claude-wrapped --year 2025</code></p></details>
+      <details><summary>Why does it say no Claude Code activity found?</summary><p>There is no Claude Code history on this computer for that year. Run it on the machine where you use Claude Code.</p></details>
+      <details><summary>Does it work with Codex, Gemini CLI or Cursor?</summary><p>You can run it from any coding agent, but it only wraps your Claude Code usage.</p></details>
+    </div>
+  </section>
 </main>
 
 <footer class="wrap" data-window>
   <p class="cap"><span>Made by</span><svg width="110" height="14" viewBox="0 0 110 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 7h109M103 1l6 6-6 6"/></svg></p>
   <div><a class="by t" href="https://github.com/potakaaa">Rald<small>@potakaaa on GitHub</small></a></div>
-  <div class="foot"><a class="repo" href="https://github.com/potakaaa/claude-wrapped"><span>github.com/potakaaa/claude-wrapped</span><svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 6h25M20 1l5 5-5 5"/></svg></a><span>Open source · MIT</span></div>
+  <div class="foot"><a class="repo" href="https://github.com/potakaaa/claude-wrapped"><span>github.com/potakaaa/claude-wrapped</span><svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 6h25M20 1l5 5-5 5"/></svg></a><span>Open source · MIT · Not affiliated with Anthropic</span></div>
 </footer>
 
 <script src="silk.js"></script>

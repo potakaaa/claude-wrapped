@@ -17,5 +17,15 @@
   "repository": "github:potakaaa/claude-wrapped",
   "scripts": {
     "test": "node --test"
-  }
+  },
+  "homepage": "https://claudewrapped.rald.site",
+  "keywords": [
+    "claude-code",
+    "claude",
+    "wrapped",
+    "year-in-review",
+    "spotify-wrapped",
+    "usage-stats",
+    "cli"
+  ]
 }

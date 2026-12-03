@@ -529,7 +529,7 @@ document.getElementById('share').addEventListener('click', () => {
   if (!gl) return;
   renderCard().toBlob(async b => {
     const f = new File([b], `claude-wrapped-${Y}-${pad(cur + 1)}.png`, { type: 'image/png' });
-    try { if (navigator.canShare && navigator.canShare({ files: [f] })) return await navigator.share({ files: [f], title: `Claude Wrapped ${Y}` }); }
+    try { if (navigator.canShare && navigator.canShare({ files: [f] })) return await navigator.share({ files: [f], title: `Claude Wrapped ${Y}`, text: `My Claude Code year, wrapped. Get yours: claudewrapped.rald.site #ClaudeWrapped` }); }
     catch (e) { if (e.name === 'AbortError') return; }                                // cancelled sheet is not a failure; anything else falls through to download
     const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
