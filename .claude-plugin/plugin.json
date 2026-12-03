@@ -1,0 +1,6 @@
+{
+  "name": "claude-wrapped",
+  "version": "0.1.0",
+  "description": "Your year in Claude Code, wrapped: story cards built from your local session logs.",
+  "license": "MIT"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "claude-wrapped",
+  "owner": { "name": "potakaaa" },
+  "plugins": [{ "name": "claude-wrapped", "source": "./", "description": "Your year in Claude Code, wrapped." }]
+}
