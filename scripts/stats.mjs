@@ -75,20 +75,19 @@ async function readFile(file) {
 
     // assistant
     const m = o.message || {};
-    if (m.id && seenMsg.has(m.id + (Array.isArray(content) ? content.map(c => c.type).join() : ''))) continue;
-    if (m.id) {
-      if (!seenMsg.has(m.id)) {
-        s.assistantTurns++;
-        if (m.model && !m.model.startsWith('<')) inc(s.models, m.model);
-        const u = m.usage || {};
-        s.tokens.input += u.input_tokens || 0; s.tokens.output += u.output_tokens || 0;
-        s.tokens.cacheRead += u.cache_read_input_tokens || 0; s.tokens.cacheWrite += u.cache_creation_input_tokens || 0;
-      }
-      seenMsg.add(m.id); seenMsg.add(m.id + (Array.isArray(content) ? content.map(c => c.type).join() : ''));
+    // Claude Code logs one line per content block, all sharing message.id: count usage once per id, tools once per tool_use.id.
+    if (m.id && !seenMsg.has(m.id)) {
+      s.assistantTurns++;
+      if (m.model && !m.model.startsWith('<')) inc(s.models, m.model);
+      const u = m.usage || {};
+      s.tokens.input += u.input_tokens || 0; s.tokens.output += u.output_tokens || 0;
+      s.tokens.cacheRead += u.cache_read_input_tokens || 0; s.tokens.cacheWrite += u.cache_creation_input_tokens || 0;
+      seenMsg.add(m.id);
     }
     if (!Array.isArray(content)) continue;
     for (const c of content) {
-      if (c.type !== 'tool_use') continue;
+      if (c.type !== 'tool_use' || (c.id && seenMsg.has(c.id))) continue;
+      if (c.id) seenMsg.add(c.id);
       s.toolCalls++;
       const name = c.name?.startsWith('mcp__') ? 'MCP: ' + c.name.split('__')[1] : c.name;
       inc(s.tools, name);

@@ -1,5 +1,6 @@
 {
-  "name": "claude-wrapped",
+  "name": "potakaaa",
   "owner": { "name": "potakaaa" },
-  "plugins": [{ "name": "claude-wrapped", "source": "./", "description": "Your year in Claude Code, wrapped." }]
+  "metadata": { "description": "Claude Wrapped: your year in Claude Code, as story cards." },
+  "plugins": [{ "name": "wrapped", "source": "./", "description": "Your year in Claude Code, wrapped." }]
 }

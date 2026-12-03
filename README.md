@@ -8,7 +8,7 @@ Everything runs on your computer. It reads your local Claude Code history and ma
 
 ## Get yours in 30 seconds
 
-You need [Node.js](https://nodejs.org) 18 or newer. If you use Claude Code, you already have it.
+You need [Node.js](https://nodejs.org) 18 or newer. Check with `node -v` in a terminal.
 
 ### Option 1: just ask your AI (easiest)
 
@@ -32,7 +32,7 @@ Inside Claude Code, run these two lines:
 
 ```
 /plugin marketplace add potakaaa/claude-wrapped
-/plugin install claude-wrapped@claude-wrapped
+/plugin install wrapped@potakaaa
 ```
 
 From then on, just say **"claude wrapped"** to Claude.

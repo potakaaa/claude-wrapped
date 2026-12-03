@@ -1,6 +1,11 @@
 {
-  "name": "claude-wrapped",
+  "name": "wrapped",
   "version": "0.1.0",
   "description": "Your year in Claude Code, wrapped: story cards built from your local session logs.",
-  "license": "MIT"
+  "license": "MIT",
+  "author": {
+    "name": "potakaaa",
+    "url": "https://github.com/potakaaa"
+  },
+  "homepage": "https://claudewrapped.rald.site"
 }

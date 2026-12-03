@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Claude Wrapped · Your year in Claude Code</title>
+<meta name="description" content="Your year in Claude Code, as story cards you can post. One command, runs on your computer, nothing uploaded.">
+<meta name="theme-color" content="#0e0d12">
+<link rel="canonical" href="https://claudewrapped.rald.site/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://claudewrapped.rald.site/">
+<meta property="og:title" content="Claude Wrapped · Your year in Claude Code">
+<meta property="og:description" content="Your year in Claude Code, as story cards you can post. One command, runs on your computer, nothing uploaded.">
+<meta property="og:image" content="https://claudewrapped.rald.site/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://claudewrapped.rald.site/og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0e0d12;--cream:#F0EEE6;--muted:rgba(240,238,230,.72);--line:rgba(240,238,230,.26);--apricot:#F2A45C;
+  --gut:clamp(20px,5.8vw,84px);--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+html{background:var(--bg);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:300 16px/1.6 Unbounded,system-ui,sans-serif;color:var(--cream);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cream);outline-offset:4px}
+/* the silk is fixed behind the page; hero and footer are windows onto it, the middle is solid */
+#silk{position:fixed;inset:0;width:100%;height:100lvh;z-index:0;display:block}
+.nogl #silk{display:none}
+.nogl body{background:linear-gradient(200deg,transparent 40%,var(--bg) 78%),conic-gradient(from 200deg at 74% 26%,#1b1650,#C15F3C 22%,#F2A45C 34%,#5b2a86 52%,#0e0d12 70%,#1b1650) fixed}
+.grain{position:fixed;inset:0;z-index:9;pointer-events:none;background-size:256px 256px}
+main,footer,header{position:relative;z-index:1}
+.solid{background:var(--bg)}
+.wrap{padding-left:var(--gut);padding-right:var(--gut)}
+.cap{display:flex;align-items:center;gap:16px;font-size:clamp(13px,1.1vw,15px);font-weight:400;color:var(--muted)}
+.cap span{white-space:nowrap}
+.cap svg{flex:0 1 auto;min-width:0}
+.t{font-weight:300;letter-spacing:-.045em;line-height:.98}
+.link{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-weight:400;font-size:14px}
+.link span{padding-bottom:4px;border-bottom:1px solid var(--line);transition:border-color .2s}
+.link:hover span{border-color:var(--cream)}
+.link svg{transition:transform .25s}.link:hover svg{transform:translateX(4px)}
+/* a command is a ruled line with a quiet Copy at the end, never a box */
+.cmd{display:flex;align-items:center;gap:16px;min-width:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);min-height:56px}
+.cmd code{flex:1;min-width:0;overflow-x:auto;white-space:pre;font:400 clamp(12px,1.15vw,15.5px)/1.7 var(--mono);padding:14px 0;scrollbar-width:none}
+.cmd code::-webkit-scrollbar{display:none}
+.cmd button{flex:none;min-width:64px;min-height:44px;border:0;background:none;color:var(--muted);font:400 12.5px/1 Unbounded,sans-serif;text-align:right;cursor:pointer;transition:color .2s}
+.cmd button:hover,.cmd button.ok{color:var(--cream)}
+
+/* hero */
+.top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding-top:clamp(18px,2.4vw,34px);font-size:clamp(12.5px,1.05vw,15px);font-weight:400}
+.top .mark{display:flex;align-items:center;gap:10px}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:120px;padding-bottom:clamp(40px,6vw,84px)}
+.hero h1{font-size:clamp(56px,min(17.5vw,20svh),184px);line-height:.9;margin:clamp(18px,2vw,30px) 0 0 -.04em}
+.hero .pitch{font-size:clamp(16px,1.7vw,24px);line-height:1.45;letter-spacing:-.015em;color:var(--muted);max-width:26em;margin-top:clamp(22px,2.6vw,40px)}
+.hero .cta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 44px;margin-top:clamp(28px,3vw,48px)}
+.hero .cmd{flex:1 1 320px;max-width:560px}
+
+/* cards */
+.show{padding-top:clamp(84px,11vw,170px);padding-bottom:clamp(60px,8vw,120px);overflow:hidden}
+.show h2,.get h2{font-size:clamp(34px,5.6vw,84px);margin-top:20px}
+.show .sub{color:var(--muted);font-size:clamp(14px,1.25vw,17px);max-width:30em;margin-top:22px}
+.fan{list-style:none;display:flex;gap:14px;margin:clamp(40px,5vw,70px) calc(var(--gut)*-1) 0;padding:10px var(--gut) 30px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.fan::-webkit-scrollbar{display:none}
+.fan li{flex:none;width:min(62vw,270px);scroll-snap-align:center}
+.fan a{display:block;border-radius:10px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.5);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.fan img{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#141413}
+@media (min-width:900px){
+  .fan{justify-content:center;gap:0;overflow:visible;margin-top:clamp(70px,8vw,120px);padding-bottom:clamp(60px,7vw,110px)}
+  .fan li{width:clamp(150px,16.5vw,250px);margin:0 -2.2vw;transform:rotate(calc(var(--i)*5.5deg)) translateY(calc(var(--i)*var(--i)*1.05vw));transform-origin:50% 130%;transition:transform .45s cubic-bezier(.2,.8,.2,1);z-index:calc(4 - max(var(--i),-1*var(--i)))}
+  .fan li:hover,.fan li:focus-within{transform:rotate(calc(var(--i)*5.5deg)) translateY(calc(var(--i)*var(--i)*1.05vw - 3.2vw)) scale(1.06);z-index:8}
+}
+.show .after{display:flex;justify-content:center;margin-top:8px}
+
+/* get yours */
+.get{padding-top:clamp(60px,8vw,120px);padding-bottom:clamp(84px,11vw,170px)}
+.routes{list-style:none;margin-top:clamp(40px,5vw,72px);border-bottom:1px solid var(--line)}
+.routes li>*{min-width:0}
+.routes li{display:grid;grid-template-columns:minmax(0,1fr);gap:10px 40px;padding:clamp(26px,3vw,42px) 0;border-top:1px solid var(--line)}
+.routes .no{font-size:clamp(34px,4vw,60px);font-weight:300;letter-spacing:-.05em;line-height:1;color:var(--apricot)}
+.routes h3{font-size:clamp(19px,1.9vw,27px);font-weight:300;letter-spacing:-.03em;line-height:1.2}
+.routes p{color:var(--muted);font-size:clamp(13.5px,1.1vw,15.5px);margin-top:8px;max-width:30em}
+.routes .cmd{margin-top:10px;align-self:center;border-color:rgba(240,238,230,.16)}
+@media (min-width:900px){.routes li{grid-template-columns:110px minmax(0,.9fr) minmax(0,1.25fr);align-items:start}.routes .cmd{margin-top:0}}
+.private{margin-top:clamp(28px,3vw,44px);color:var(--muted);font-size:clamp(13.5px,1.1vw,15.5px);max-width:40em}
+.private b{font-weight:400;color:var(--cream)}
+
+/* footer: a second window onto the silk */
+footer{min-height:86svh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:160px;padding-bottom:clamp(28px,3.4vw,48px)}
+footer::before{content:'';position:absolute;inset:0 0 auto;height:160px;background:linear-gradient(var(--bg),transparent);pointer-events:none}
+.by{display:inline-block;font-size:clamp(92px,12.5vw,176px);line-height:.92;margin:14px 0 0 -.04em}
+.by small{display:block;font-size:.2em;letter-spacing:-.02em;color:var(--muted);margin:.7em 0 0 .25em;transition:color .2s}
+.by:hover small{color:var(--cream)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 32px;margin-top:clamp(36px,5vw,72px);padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;font-weight:400;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="silk" data-silk aria-hidden="true"></canvas>
+<div class="grain" data-grain aria-hidden="true"></div>
+
+<header class="top wrap">
+  <span class="mark"><svg width="18" height="18" viewBox="-12 -12 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M0-10.5V10.5M-10.5 0H10.5M-4.6-4.6 4.6 4.6M-4.6 4.6 4.6-4.6"/></svg>claude wrapped · 2026</span>
+  <a class="link" href="https://github.com/potakaaa/claude-wrapped"><span>GitHub</span></a>
+</header>
+
+<main>
+  <section class="hero wrap" data-window>
+    <p class="cap"><span>Your year in Claude Code</span><svg width="150" height="14" viewBox="0 0 150 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 7h149M143 1l6 6-6 6"/></svg></p>
+    <h1 class="t">Claude<br>Wrapped</h1>
+    <p class="pitch">Your year in Claude Code, as story cards you can post. Real numbers from your own usage, on liquid gradients.</p>
+    <div class="cta">
+      <div class="cmd"><code>npx -y github:potakaaa/claude-wrapped</code><button type="button" data-copy aria-label="Copy the command">Copy</button></div>
+      <a class="link" href="https://github.com/potakaaa/claude-wrapped"><span>View on GitHub</span><svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 6h25M20 1l5 5-5 5"/></svg></a>
+    </div>
+  </section>
+
+  <section class="show solid wrap" aria-labelledby="h-cards">
+    <p class="cap"><span>01</span><svg width="110" height="14" viewBox="0 0 110 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 7h109M103 1l6 6-6 6"/></svg><span>The cards</span></p>
+    <h2 class="t" id="h-cards">Seven cards.<br>One very busy year.</h2>
+    <p class="sub">Prompts, tokens, your peak hour, top projects, your lead model and your coding aura. Made with sample data here; yours will be more incriminating.</p>
+    <ol class="fan">
+      <li style="--i:-3"><a href="demo.html#1"><img src="cards/1.jpg" width="540" height="960" alt="Intro card: Your year, wrapped."></a></li>
+      <li style="--i:-2"><a href="demo.html#2"><img src="cards/2.jpg" width="540" height="960" loading="lazy" alt="Prompts card: 15,368 prompts sent."></a></li>
+      <li style="--i:-1"><a href="demo.html#3"><img src="cards/3.jpg" width="540" height="960" loading="lazy" alt="Tokens card: 48.6 billion tokens."></a></li>
+      <li style="--i:0"><a href="demo.html#7"><img src="cards/7.jpg" width="540" height="960" loading="lazy" alt="Summary card: the whole year on one poster."></a></li>
+      <li style="--i:1"><a href="demo.html#4"><img src="cards/4.jpg" width="540" height="960" loading="lazy" alt="Peak hour card: 10 PM, drawn as an eclipse."></a></li>
+      <li style="--i:2"><a href="demo.html#5"><img src="cards/5.jpg" width="540" height="960" loading="lazy" alt="Top projects and lead model card."></a></li>
+      <li style="--i:3"><a href="demo.html#6"><img src="cards/6.jpg" width="540" height="960" loading="lazy" alt="Aura card: The Conductor."></a></li>
+    </ol>
+    <p class="after"><a class="link" href="demo.html"><span>Play the live demo</span><svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 6h25M20 1l5 5-5 5"/></svg></a></p>
+  </section>
+
+  <section class="get solid wrap" id="get" aria-labelledby="h-get">
+    <p class="cap"><span>02</span><svg width="110" height="14" viewBox="0 0 110 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 7h109M103 1l6 6-6 6"/></svg><span>Get yours</span></p>
+    <h2 class="t" id="h-get">Yours, in about<br>thirty seconds.</h2>
+    <ol class="routes">
+      <li><span class="no" aria-hidden="true">01</span>
+        <div><h3>Just ask your AI</h3><p>The easiest way. Paste this into Claude Code, Codex, Gemini CLI, Cursor or any coding agent. Your wrapped opens in the browser.</p></div>
+        <div class="cmd"><code>Run my Claude Wrapped: npx -y github:potakaaa/claude-wrapped</code><button type="button" data-copy aria-label="Copy the prompt">Copy</button></div></li>
+      <li><span class="no" aria-hidden="true">02</span>
+        <div><h3>One command in your terminal</h3><p>Needs Node.js 18 or newer. Check with <code>node -v</code>.</p></div>
+        <div class="cmd"><code>npx -y github:potakaaa/claude-wrapped</code><button type="button" data-copy aria-label="Copy the command">Copy</button></div></li>
+      <li><span class="no" aria-hidden="true">03</span>
+        <div><h3>Install the Claude Code plugin</h3><p>Run these two lines inside Claude Code. From then on, just say “claude wrapped”.</p></div>
+        <div class="cmd"><code>/plugin marketplace add potakaaa/claude-wrapped
+/plugin install wrapped@potakaaa</code><button type="button" data-copy aria-label="Copy both lines">Copy</button></div></li>
+    </ol>
+    <p class="private"><b>Private by design.</b> It runs on your computer, reads your local Claude Code history and makes one web page. Nothing is uploaded anywhere.</p>
+  </section>
+</main>
+
+<footer class="wrap" data-window>
+  <p class="cap"><span>Made by</span><svg width="110" height="14" viewBox="0 0 110 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 7h109M103 1l6 6-6 6"/></svg></p>
+  <div><a class="by t" href="https://github.com/potakaaa">Rald<small>@potakaaa on GitHub</small></a></div>
+  <div class="foot"><a class="link" href="https://github.com/potakaaa/claude-wrapped"><span>github.com/potakaaa/claude-wrapped</span></a><span>Open source · MIT</span></div>
+</footer>
+
+<script src="silk.js"></script>
+<script>
+document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+  const code = b.parentElement.querySelector('code');
+  try { await navigator.clipboard.writeText(code.textContent); b.textContent = 'Copied'; }
+  catch { getSelection().selectAllChildren(code); b.textContent = 'Press ⌘C'; } // no clipboard permission: select it so one keypress finishes the job
+  b.classList.add('ok'); setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('ok'); }, 1600);
+}));
+</script>
+</body>
+</html>
