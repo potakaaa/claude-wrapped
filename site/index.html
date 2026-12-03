@@ -84,6 +84,10 @@ main,footer,header{position:relative;z-index:1}
 .hero .cta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 44px;margin-top:clamp(28px,3vw,48px)}
 .hero .cmd{flex:1 1 320px;max-width:560px}
 
+/* film */
+.film{padding-top:clamp(24px,4vw,60px)}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#141413;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+
 /* cards */
 .show{padding-top:clamp(72px,9vw,140px);padding-bottom:clamp(36px,5vw,80px);overflow:hidden}
 .show h2,.get h2,.auras-s h2,.faq h2{font-size:clamp(34px,5.6vw,84px);margin-top:20px}
@@ -173,6 +177,13 @@ footer::before{content:'';position:absolute;inset:0 0 auto;height:160px;backgrou
     </div>
   </section>
 
+  <section class="film wrap" aria-label="Demo video: how to run Claude Wrapped">
+    <video data-film muted loop playsinline preload="none" poster="media/poster.jpg" width="1920" height="1080">
+      <source src="media/demo.webm" type="video/webm">
+      <source src="media/demo.mp4" type="video/mp4">
+    </video>
+  </section>
+
   <section class="show solid wrap" aria-labelledby="h-cards">
     <p class="cap"><span>01</span><svg width="110" height="14" viewBox="0 0 110 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 7h109M103 1l6 6-6 6"/></svg><span>The cards</span></p>
     <h2 class="t" id="h-cards">Seven cards.<br>One very busy year.</h2>
@@ -240,6 +251,15 @@ footer::before{content:'';position:absolute;inset:0 0 auto;height:160px;backgrou
   <div class="foot"><a class="repo" href="https://github.com/potakaaa/claude-wrapped"><span>github.com/potakaaa/claude-wrapped</span><svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 6h25M20 1l5 5-5 5"/></svg></a><span>Open source · MIT · Not affiliated with Anthropic</span></div>
 </footer>
 
+<script>
+// play only while visible; reduced motion gets poster + controls
+(() => {
+  const v = document.querySelector('[data-film]');
+  if (!v) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.controls = true; return; }
+  new IntersectionObserver(([e]) => { e.isIntersecting ? v.play().catch(() => {}) : v.pause(); }, { threshold: .25 }).observe(v);
+})();
+</script>
 <script src="silk.js"></script>
 <script>
 document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
