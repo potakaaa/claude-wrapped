@@ -3,19 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Claude Wrapped · Your year in Claude Code</title>
-<meta name="description" content="Your year in Claude Code, as story cards you can post. One command, runs on your computer, nothing uploaded.">
+<title>Claude Wrapped · Your year in Claude Code, wrapped</title>
+<meta name="description" content="Claude Wrapped is a Spotify Wrapped for Claude Code: your prompts, tokens, peak hour, top projects and coding aura as story cards you can post. One command, runs locally, nothing uploaded.">
+<meta name="author" content="Rald (potakaaa)">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0e0d12">
 <link rel="canonical" href="https://claudewrapped.rald.site/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Claude Wrapped">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://claudewrapped.rald.site/">
-<meta property="og:title" content="Claude Wrapped · Your year in Claude Code">
-<meta property="og:description" content="Your year in Claude Code, as story cards you can post. One command, runs on your computer, nothing uploaded.">
+<meta property="og:title" content="Claude Wrapped · Your year in Claude Code, wrapped">
+<meta property="og:description" content="Your year in Claude Code as story cards you can post. Prompts, tokens, peak hour and your coding aura. One command, nothing uploaded.">
 <meta property="og:image" content="https://claudewrapped.rald.site/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Claude Wrapped story cards on a warm liquid gradient">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude Wrapped · Your year in Claude Code, wrapped">
+<meta name="twitter:description" content="Your year in Claude Code as story cards you can post. One command, nothing uploaded.">
 <meta name="twitter:image" content="https://claudewrapped.rald.site/og.png">
+<meta name="twitter:image:alt" content="Claude Wrapped story cards on a warm liquid gradient">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://claudewrapped.rald.site/#site","name":"Claude Wrapped","url":"https://claudewrapped.rald.site/"},
+{"@type":"SoftwareApplication","name":"Claude Wrapped","url":"https://claudewrapped.rald.site/","description":"A Spotify-Wrapped-style year in review for Claude Code, made from your local session logs and exported as 9:16 story cards.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows (Node.js 18+)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://claudewrapped.rald.site/og.png","downloadUrl":"https://github.com/potakaaa/claude-wrapped","license":"https://opensource.org/licenses/MIT","author":{"@type":"Person","name":"Rald","alternateName":"potakaaa","url":"https://github.com/potakaaa"}},
+{"@type":"HowTo","name":"How to get your Claude Wrapped","totalTime":"PT1M","step":[
+{"@type":"HowToStep","name":"Ask your AI","text":"Paste into Claude Code, Codex, Gemini CLI or Cursor: Run my Claude Wrapped: npx -y github:potakaaa/claude-wrapped"},
+{"@type":"HowToStep","name":"Or run one command","text":"With Node.js 18 or newer, run npx -y github:potakaaa/claude-wrapped in your terminal."},
+{"@type":"HowToStep","name":"Or install the plugin","text":"In Claude Code run /plugin marketplace add potakaaa/claude-wrapped then /plugin install wrapped@potakaaa."}]}
+]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400&display=swap" rel="stylesheet">
 <style>
@@ -118,6 +137,7 @@ footer::before{content:'';position:absolute;inset:0 0 auto;height:160px;backgrou
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 32px;margin-top:clamp(36px,5vw,72px);padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;font-weight:400;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <canvas id="silk" data-silk aria-hidden="true"></canvas>
